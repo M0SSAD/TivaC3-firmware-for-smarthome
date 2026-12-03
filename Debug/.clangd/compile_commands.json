@@ -1,0 +1,42 @@
+[
+   {
+      "directory" : "D:/Mossad/Study/uni/Embedded/Projects/Project/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"D:/Mossad/Study/uni/Embedded/Projects/Project\" -I\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/lib/clang/22/include\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c\" -xc",
+      "file"      : "D:/Mossad/Study/uni/Embedded/Projects/Project/main.c"
+   },
+   {
+      "directory" : "D:/Mossad/Study/uni/Embedded/Projects/Project/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"D:/Mossad/Study/uni/Embedded/Projects/Project\" -I\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/lib/clang/22/include\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c\" -xc",
+      "file"      : "D:/Mossad/Study/uni/Embedded/Projects/Project/bluetooth.c"
+   },
+   {
+      "directory" : "D:/Mossad/Study/uni/Embedded/Projects/Project/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"D:/Mossad/Study/uni/Embedded/Projects/Project\" -I\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/lib/clang/22/include\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c\" -xc",
+      "file"      : "D:/Mossad/Study/uni/Embedded/Projects/Project/tm4c123gh6pm_startup_ccs.c"
+   },
+   {
+      "directory" : "D:/Mossad/Study/uni/Embedded/Projects/Project/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"D:/Mossad/Study/uni/Embedded/Projects/Project\" -I\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/lib/clang/22/include\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c\" -xc",
+      "file"      : "D:/Mossad/Study/uni/Embedded/Projects/Project/app.c"
+   },
+   {
+      "directory" : "D:/Mossad/Study/uni/Embedded/Projects/Project/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"D:/Mossad/Study/uni/Embedded/Projects/Project\" -I\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/lib/clang/22/include\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c\" -xc",
+      "file"      : "D:/Mossad/Study/uni/Embedded/Projects/Project/door.c"
+   },
+   {
+      "directory" : "D:/Mossad/Study/uni/Embedded/Projects/Project/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"D:/Mossad/Study/uni/Embedded/Projects/Project\" -I\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/lib/clang/22/include\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c\" -xc",
+      "file"      : "D:/Mossad/Study/uni/Embedded/Projects/Project/lm35.c"
+   },
+   {
+      "directory" : "D:/Mossad/Study/uni/Embedded/Projects/Project/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"D:/Mossad/Study/uni/Embedded/Projects/Project\" -I\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/lib/clang/22/include\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c\" -xc",
+      "file"      : "D:/Mossad/Study/uni/Embedded/Projects/Project/timebase.c"
+   },
+   {
+      "directory" : "D:/Mossad/Study/uni/Embedded/Projects/Project/Debug",
+      "command"   : "clang++ -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"D:/Mossad/Study/uni/Embedded/Projects/Project\" -I\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include\" -DPART_TM4C123GH6PM -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/lib/clang/22/include\" -isystem\"C:/ti/ccs2101/ccs/tools/compiler/ti-cgt-armllvm_5.1.1.LTS/include/c\" -xc",
+      "file"      : "D:/Mossad/Study/uni/Embedded/Projects/Project/relay.c"
+   }
+]
