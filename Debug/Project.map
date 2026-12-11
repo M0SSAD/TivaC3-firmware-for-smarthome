@@ -1,17 +1,17 @@
 ******************************************************************************
             TI ARM Clang Linker PC v5.1.1                      
 ******************************************************************************
->> Linked Sun Nov 29 14:29:58 2026
+>> Linked Sun Dec  6 10:52:38 2026
 
 OUTPUT FILE NAME:   <Project.out>
-ENTRY POINT SYMBOL: "_c_int00_noargs"  address: 00001319
+ENTRY POINT SYMBOL: "_c_int00_noargs"  address: 0000133d
 
 
 MEMORY CONFIGURATION
 
          name            origin    length      used     unused   attr    fill
 ----------------------  --------  ---------  --------  --------  ----  --------
-  FLASH                 00000000   00040000  0000196e  0003e692  R  X
+  FLASH                 00000000   00040000  0000198e  0003e672  R  X
   SRAM                  20000000   00008000  000008ac  00007754  RW X
 
 
@@ -19,10 +19,10 @@ SEGMENT ALLOCATION MAP
 
 run origin  load origin   length   init length attrs members
 ----------  ----------- ---------- ----------- ----- -------
-00000000    00000000    00001970   00001970    r-x
-  00000000    00000000    0000151e   0000151e    r-x .text
-  00001520    00001520    00000424   00000424    r-- .rodata
-  00001944    00001944    0000002c   0000002c    r-- .cinit
+00000000    00000000    00001990   00001990    r-x
+  00000000    00000000    0000153e   0000153e    r-x .text
+  00001540    00001540    00000424   00000424    r-- .rodata
+  00001964    00001964    0000002c   0000002c    r-- .cinit
 20000000    20000000    000008af   00000000    rw-
   20000000    20000000    00000800   00000000    rw- .stack
   20000800    20000800    00000091   00000000    rw- .bss
@@ -34,7 +34,7 @@ SECTION ALLOCATION MAP
  output                                  attributes/
 section   page    origin      length       input sections
 --------  ----  ----------  ----------   ----------------
-.text      0    00000000    0000151e     
+.text      0    00000000    0000153e     
                   00000000    00000848     libc.a : _printfi.c.obj (.text:__TI_printfi_nofloat)
                   00000848    0000038e     app.o (.text.App_Task)
                   00000bd6    00000002     libclang_rt.builtins.a : aeabi_div0.c.obj (.text.__aeabi_ldiv0)
@@ -45,80 +45,80 @@ section   page    origin      length       input sections
                   00000dbc    000000b0     libclang_rt.builtins.a : udivmoddi4.S.obj (.text)
                   00000e6c    00000090     door.o (.text.Door_Init)
                   00000efc    0000008a     lm35.o (.text.LM35_Init)
-                  00000f86    00000074     libc.a : copy_decompress_lzss.c.obj (.text:decompress:lzss)
-                  00000ffa    00000002     --HOLE-- [fill = 0]
-                  00000ffc    00000066     relay.o (.text.Relay_Init)
-                  00001062    00000064     app.o (.text.App_Init)
-                  000010c6    00000064     timebase.o (.text.Time_Millis)
-                  0000112a    0000005c     app.o (.text.Evaluate_Alarm)
-                  00001186    0000005a     door.o (.text.Door_Update)
-                  000011e0    00000048     libc.a : snprintf.c.obj (.text.snprintf)
-                  00001228    00000044            : atoi.c.obj (.text.atoi)
-                  0000126c    0000003e     timebase.o (.text.Time_Init)
-                  000012aa    00000002     --HOLE-- [fill = 0]
-                  000012ac    00000038     libc.a : autoinit.c.obj (.text:__TI_auto_init_nobinit_nopinit)
-                  000012e4    00000034     bluetooth.o (.text.BT_SendLine)
-                  00001318    00000034     libc.a : boot_cortex_m.c.obj (.text:_c_int00_noargs)
-                  0000134c    00000030            : snprintf.c.obj (.text._outs)
-                  0000137c    0000002e     lm35.o (.text.LM35_ReadTenthsC)
-                  000013aa    00000024     app.o (.text.Send_Ack)
-                  000013ce    00000022     libc.a : memccpy.c.obj (.text.memccpy)
-                  000013f0    0000001e            : memcmp.c.obj (.text.memcmp)
-                  0000140e    00000018     relay.o (.text.Relay_SetLamp)
-                  00001426    00000018     relay.o (.text.Relay_SetPlug)
-                  0000143e    00000018     libc.a : snprintf.c.obj (.text._outc)
-                  00001456    00000002     --HOLE-- [fill = 0]
-                  00001458    00000014     libclang_rt.builtins.a : aeabi_uldivmod.S.obj (.text)
-                  0000146c    00000012     libc.a : memcpy_t2.S.obj (.text:TI_memcpy_small)
-                  0000147e    00000012            : copy_zero_init.c.obj (.text:decompress:ZI:__TI_zero_init_nomemset)
-                  00001490    00000012     libclang_rt.builtins.a : aeabi_memset.S.obj (.text)
-                  000014a2    00000010     libc.a : wcslen.c.obj (.text.wcslen)
-                  000014b2    0000000e            : _printfi.c.obj (.text.strlen)
-                  000014c0    0000000e            : memset_t2.S.obj (.text:TI_memset_small)
-                  000014ce    0000000e            : copy_decompress_none.c.obj (.text:decompress:none)
-                  000014dc    0000000c     door.o (.text.Door_IsOpen)
-                  000014e8    0000000a     main.o (.text.main)
-                  000014f2    00000002     --HOLE-- [fill = 0]
-                  000014f4    00000008     libc.a : aeabi_portable.c.obj (.text.__aeabi_errno_addr)
-                  000014fc    00000006     tm4c123gh6pm_startup_ccs.o (.text.ResetISR)
-                  00001502    00000006     libc.a : exit.c.obj (.text:abort)
-                  00001508    00000004     libsysbm.a : hostexit.c.obj (.text.HOSTexit)
-                  0000150c    00000004     libc.a : pre_init.c.obj (.text._system_pre_init)
-                  00001510    00000004     libclang_rt.builtins.a : aeabi_memcpy.S.obj (.text)
-                  00001514    00000002     tm4c123gh6pm_startup_ccs.o (.text.FaultISR)
-                  00001516    00000002     --HOLE-- [fill = 0]
-                  00001518    00000002     tm4c123gh6pm_startup_ccs.o (.text.IntDefaultHandler)
-                  0000151a    00000002     --HOLE-- [fill = 0]
-                  0000151c    00000002     tm4c123gh6pm_startup_ccs.o (.text.NmiSR)
+                  00000f86    00000002     --HOLE-- [fill = 0]
+                  00000f88    0000008a     relay.o (.text.Relay_Init)
+                  00001012    00000074     libc.a : copy_decompress_lzss.c.obj (.text:decompress:lzss)
+                  00001086    00000064     app.o (.text.App_Init)
+                  000010ea    00000064     timebase.o (.text.Time_Millis)
+                  0000114e    0000005c     app.o (.text.Evaluate_Alarm)
+                  000011aa    0000005a     door.o (.text.Door_Update)
+                  00001204    00000048     libc.a : snprintf.c.obj (.text.snprintf)
+                  0000124c    00000044            : atoi.c.obj (.text.atoi)
+                  00001290    0000003e     timebase.o (.text.Time_Init)
+                  000012ce    00000002     --HOLE-- [fill = 0]
+                  000012d0    00000038     libc.a : autoinit.c.obj (.text:__TI_auto_init_nobinit_nopinit)
+                  00001308    00000034     bluetooth.o (.text.BT_SendLine)
+                  0000133c    00000034     libc.a : boot_cortex_m.c.obj (.text:_c_int00_noargs)
+                  00001370    00000030            : snprintf.c.obj (.text._outs)
+                  000013a0    0000002e     lm35.o (.text.LM35_ReadTenthsC)
+                  000013ce    00000024     app.o (.text.Send_Ack)
+                  000013f2    00000022     libc.a : memccpy.c.obj (.text.memccpy)
+                  00001414    0000001e            : memcmp.c.obj (.text.memcmp)
+                  00001432    00000018            : snprintf.c.obj (.text._outc)
+                  0000144a    00000016     relay.o (.text.Relay_SetLamp)
+                  00001460    00000016     relay.o (.text.Relay_SetPlug)
+                  00001476    00000002     --HOLE-- [fill = 0]
+                  00001478    00000014     libclang_rt.builtins.a : aeabi_uldivmod.S.obj (.text)
+                  0000148c    00000012     libc.a : memcpy_t2.S.obj (.text:TI_memcpy_small)
+                  0000149e    00000012            : copy_zero_init.c.obj (.text:decompress:ZI:__TI_zero_init_nomemset)
+                  000014b0    00000012     libclang_rt.builtins.a : aeabi_memset.S.obj (.text)
+                  000014c2    00000010     libc.a : wcslen.c.obj (.text.wcslen)
+                  000014d2    0000000e            : _printfi.c.obj (.text.strlen)
+                  000014e0    0000000e            : memset_t2.S.obj (.text:TI_memset_small)
+                  000014ee    0000000e            : copy_decompress_none.c.obj (.text:decompress:none)
+                  000014fc    0000000c     door.o (.text.Door_IsOpen)
+                  00001508    0000000a     main.o (.text.main)
+                  00001512    00000002     --HOLE-- [fill = 0]
+                  00001514    00000008     libc.a : aeabi_portable.c.obj (.text.__aeabi_errno_addr)
+                  0000151c    00000006     tm4c123gh6pm_startup_ccs.o (.text.ResetISR)
+                  00001522    00000006     libc.a : exit.c.obj (.text:abort)
+                  00001528    00000004     libsysbm.a : hostexit.c.obj (.text.HOSTexit)
+                  0000152c    00000004     libc.a : pre_init.c.obj (.text._system_pre_init)
+                  00001530    00000004     libclang_rt.builtins.a : aeabi_memcpy.S.obj (.text)
+                  00001534    00000002     tm4c123gh6pm_startup_ccs.o (.text.FaultISR)
+                  00001536    00000002     --HOLE-- [fill = 0]
+                  00001538    00000002     tm4c123gh6pm_startup_ccs.o (.text.IntDefaultHandler)
+                  0000153a    00000002     --HOLE-- [fill = 0]
+                  0000153c    00000002     tm4c123gh6pm_startup_ccs.o (.text.NmiSR)
 
-.rodata    0    00001520    00000424     
-                  00001520    0000026c     tm4c123gh6pm_startup_ccs.o (.rodata.g_pfnVectors)
-                  0000178c    00000004     --HOLE-- [fill = 0]
-                  00001790    00000101     libc.a : aeabi_ctype.S.obj (.rodata:__aeabi_ctype_table_)
-                  00001891    00000011            : _printfi.c.obj (.rodata.str1.10348868589481759720.1)
-                  000018a2    00000011            : _printfi.c.obj (.rodata.str1.15363888844622738466.1)
-                  000018b3    0000000d     app.o (.rodata.str1.3543938948723267646.1)
-                  000018c0    0000000c     app.o (.rodata.str1.4360399834097859481.1)
-                  000018cc    0000000b     app.o (.rodata.str1.10450196737795524526.1)
-                  000018d7    0000000b     app.o (.rodata.str1.1155299426122084162.1)
-                  000018e2    0000000b     app.o (.rodata.str1.1944712146988729081.1)
-                  000018ed    0000000b     app.o (.rodata.str1.5602021903949372904.1)
-                  000018f8    0000000a     app.o (.rodata.str1.13935281678674483141.1)
-                  00001902    00000008     app.o (.rodata.str1.11849843482968746561.1)
-                  0000190a    00000008     app.o (.rodata.str1.14141965288680528547.1)
-                  00001912    00000008     app.o (.rodata.str1.8682387830711593804.1)
-                  0000191a    00000007     app.o (.rodata.str1.12441497784875596899.1)
-                  00001921    00000007     app.o (.rodata.str1.2540114484728192048.1)
-                  00001928    00000007     app.o (.rodata.str1.2568190970272041647.1)
-                  0000192f    00000007     app.o (.rodata.str1.2606929252065540862.1)
-                  00001936    00000007     app.o (.rodata.str1.6810515665389614968.1)
-                  0000193d    00000007     app.o (.rodata.str1.7777424699149452427.1)
+.rodata    0    00001540    00000424     
+                  00001540    0000026c     tm4c123gh6pm_startup_ccs.o (.rodata.g_pfnVectors)
+                  000017ac    00000004     --HOLE-- [fill = 0]
+                  000017b0    00000101     libc.a : aeabi_ctype.S.obj (.rodata:__aeabi_ctype_table_)
+                  000018b1    00000011            : _printfi.c.obj (.rodata.str1.10348868589481759720.1)
+                  000018c2    00000011            : _printfi.c.obj (.rodata.str1.15363888844622738466.1)
+                  000018d3    0000000d     app.o (.rodata.str1.3543938948723267646.1)
+                  000018e0    0000000c     app.o (.rodata.str1.4360399834097859481.1)
+                  000018ec    0000000b     app.o (.rodata.str1.10450196737795524526.1)
+                  000018f7    0000000b     app.o (.rodata.str1.1155299426122084162.1)
+                  00001902    0000000b     app.o (.rodata.str1.1944712146988729081.1)
+                  0000190d    0000000b     app.o (.rodata.str1.5602021903949372904.1)
+                  00001918    0000000a     app.o (.rodata.str1.13935281678674483141.1)
+                  00001922    00000008     app.o (.rodata.str1.11849843482968746561.1)
+                  0000192a    00000008     app.o (.rodata.str1.14141965288680528547.1)
+                  00001932    00000008     app.o (.rodata.str1.8682387830711593804.1)
+                  0000193a    00000007     app.o (.rodata.str1.12441497784875596899.1)
+                  00001941    00000007     app.o (.rodata.str1.2540114484728192048.1)
+                  00001948    00000007     app.o (.rodata.str1.2568190970272041647.1)
+                  0000194f    00000007     app.o (.rodata.str1.2606929252065540862.1)
+                  00001956    00000007     app.o (.rodata.str1.6810515665389614968.1)
+                  0000195d    00000007     app.o (.rodata.str1.7777424699149452427.1)
 
-.cinit     0    00001944    0000002c     
-                  00001944    0000000c     (__TI_handler_table)
-                  00001950    00000008     (.cinit..bss.load) [load image, compression = zero_init]
-                  00001958    00000008     (.cinit..data.load) [load image, compression = lzss]
-                  00001960    00000010     (__TI_cinit_table)
+.cinit     0    00001964    0000002c     
+                  00001964    0000000c     (__TI_handler_table)
+                  00001970    00000008     (.cinit..bss.load) [load image, compression = zero_init]
+                  00001978    00000008     (.cinit..data.load) [load image, compression = lzss]
+                  00001980    00000010     (__TI_cinit_table)
 
 .init_array 
 *          0    00000000    00000000     UNINITIALIZED
@@ -165,11 +165,11 @@ MODULE SUMMARY
        bluetooth.o                  532    0         69     
        door.o                       246    0         6      
        lm35.o                       184    0         0      
+       relay.o                      182    0         0      
        timebase.o                   162    0         12     
-       relay.o                      150    0         0      
        main.o                       10     0         0      
     +--+----------------------------+------+---------+---------+
-       Total:                       2434   765       166    
+       Total:                       2466   765       166    
                                                             
     C:\ti\ccs2101\ccs\tools\compiler\ti-cgt-armllvm_5.1.1.LTS\lib\armv7em-ti-none-eabihf/c/libc.a
        _printfi.c.obj               2134   34        0      
@@ -209,19 +209,19 @@ MODULE SUMMARY
        Stack:                       0      0         2048   
        Linker Generated:            0      44        0      
     +--+----------------------------+------+---------+---------+
-       Grand Total:                 5390   1100      2218   
+       Grand Total:                 5422   1100      2218   
 
 
 LINKER GENERATED COPY TABLES
 
-__TI_cinit_table @ 00001960 records: 2, size/record: 8, table size: 16
-	.bss: load addr=00001950, load size=00000008 bytes, run addr=20000800, run size=00000091 bytes, compression=zero_init
-	.data: load addr=00001958, load size=00000008 bytes, run addr=20000894, run size=0000001b bytes, compression=lzss
+__TI_cinit_table @ 00001980 records: 2, size/record: 8, table size: 16
+	.bss: load addr=00001970, load size=00000008 bytes, run addr=20000800, run size=00000091 bytes, compression=zero_init
+	.data: load addr=00001978, load size=00000008 bytes, run addr=20000894, run size=0000001b bytes, compression=lzss
 
 
 LINKER GENERATED HANDLER TABLE
 
-__TI_handler_table @ 00001944 records: 3, size/record: 4, table size: 12
+__TI_handler_table @ 00001964 records: 3, size/record: 4, table size: 12
 	index: 0, handler: __TI_decompress_lzss
 	index: 1, handler: __TI_decompress_none
 	index: 2, handler: __TI_zero_init
@@ -231,25 +231,25 @@ GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name
 
 address   name                          
 -------   ----                          
-00001063  App_Init                      
+00001087  App_Init                      
 00000849  App_Task                      
 00000bd9  BT_ReadLine                   
-000012e5  BT_SendLine                   
-00001508  C$$EXIT                       
+00001309  BT_SendLine                   
+00001528  C$$EXIT                       
 00000e6d  Door_Init                     
-000014dd  Door_IsOpen                   
-00001187  Door_Update                   
-00001509  HOSTexit                      
+000014fd  Door_IsOpen                   
+000011ab  Door_Update                   
+00001529  HOSTexit                      
 00000efd  LM35_Init                     
-0000137d  LM35_ReadTenthsC              
-00000ffd  Relay_Init                    
-0000140f  Relay_SetLamp                 
-00001427  Relay_SetPlug                 
-000014fd  ResetISR                      
-0000146d  TI_memcpy_small               
-000014c1  TI_memset_small               
-0000126d  Time_Init                     
-000010c7  Time_Millis                   
+000013a1  LM35_ReadTenthsC              
+00000f89  Relay_Init                    
+0000144b  Relay_SetLamp                 
+00001461  Relay_SetPlug                 
+0000151d  ResetISR                      
+0000148d  TI_memcpy_small               
+000014e1  TI_memset_small               
+00001291  Time_Init                     
+000010eb  Time_Millis                   
 20000800  __STACK_END                   
 00000800  __STACK_SIZE                  
 20000200  __STACK_TOP                   
@@ -262,35 +262,35 @@ address   name
 00000000  __TI_ATRegion2_region_sz      
 00000000  __TI_ATRegion2_src_addr       
 00000000  __TI_ATRegion2_trg_addr       
-00001960  __TI_CINIT_Base               
-00001970  __TI_CINIT_Limit              
-00001970  __TI_CINIT_Warm               
-00001944  __TI_Handler_Table_Base       
-00001950  __TI_Handler_Table_Limit      
-000012ad  __TI_auto_init_nobinit_nopinit
-00000f87  __TI_decompress_lzss          
-000014cf  __TI_decompress_none          
+00001980  __TI_CINIT_Base               
+00001990  __TI_CINIT_Limit              
+00001990  __TI_CINIT_Warm               
+00001964  __TI_Handler_Table_Base       
+00001970  __TI_Handler_Table_Limit      
+000012d1  __TI_auto_init_nobinit_nopinit
+00001013  __TI_decompress_lzss          
+000014ef  __TI_decompress_none          
 ffffffff  __TI_pprof_out_hndl           
 00000001  __TI_printfi_nofloat          
 ffffffff  __TI_prof_data_size           
 ffffffff  __TI_prof_data_start          
 00000000  __TI_static_base__            
-0000147f  __TI_zero_init_nomemset       
-00001790  __aeabi_ctype_table_          
-00001790  __aeabi_ctype_table_C         
+0000149f  __TI_zero_init_nomemset       
+000017b0  __aeabi_ctype_table_          
+000017b0  __aeabi_ctype_table_C         
 20000894  __aeabi_errno                 
-000014f5  __aeabi_errno_addr            
+00001515  __aeabi_errno_addr            
 00000bd7  __aeabi_ldiv0                 
-0000149b  __aeabi_memclr                
-0000149b  __aeabi_memclr4               
-0000149b  __aeabi_memclr8               
-00001511  __aeabi_memcpy                
-00001511  __aeabi_memcpy4               
-00001511  __aeabi_memcpy8               
-00001491  __aeabi_memset                
-00001491  __aeabi_memset4               
-00001491  __aeabi_memset8               
-00001459  __aeabi_uldivmod              
+000014bb  __aeabi_memclr                
+000014bb  __aeabi_memclr4               
+000014bb  __aeabi_memclr8               
+00001531  __aeabi_memcpy                
+00001531  __aeabi_memcpy4               
+00001531  __aeabi_memcpy8               
+000014b1  __aeabi_memset                
+000014b1  __aeabi_memset4               
+000014b1  __aeabi_memset8               
+00001479  __aeabi_uldivmod              
 ffffffff  __binit__                     
 UNDEFED   __mpu_init                    
 20000000  __stack                       
@@ -299,19 +299,19 @@ UNDEFED   __mpu_init
 20000000  __stop___llvm_prf_bits        
 20000000  __stop___llvm_prf_cnts        
 00000dbd  __udivmoddi4                  
-00001319  _c_int00_noargs               
+0000133d  _c_int00_noargs               
 UNDEFED   _system_post_cinit            
-0000150d  _system_pre_init              
-00001503  abort                         
-00001229  atoi                          
+0000152d  _system_pre_init              
+00001523  abort                         
+0000124d  atoi                          
 ffffffff  binit                         
-00001520  g_pfnVectors                  
+00001540  g_pfnVectors                  
 00000cf5  initialize_BT                 
-000014e9  main                          
-000013cf  memccpy                       
-000013f1  memcmp                        
-000011e1  snprintf                      
-000014a3  wcslen                        
+00001509  main                          
+000013f3  memccpy                       
+00001415  memcmp                        
+00001205  snprintf                      
+000014c3  wcslen                        
 
 
 GLOBAL SYMBOLS: SORTED BY Symbol Address 
@@ -337,53 +337,53 @@ address   name
 00000dbd  __udivmoddi4                  
 00000e6d  Door_Init                     
 00000efd  LM35_Init                     
-00000f87  __TI_decompress_lzss          
-00000ffd  Relay_Init                    
-00001063  App_Init                      
-000010c7  Time_Millis                   
-00001187  Door_Update                   
-000011e1  snprintf                      
-00001229  atoi                          
-0000126d  Time_Init                     
-000012ad  __TI_auto_init_nobinit_nopinit
-000012e5  BT_SendLine                   
-00001319  _c_int00_noargs               
-0000137d  LM35_ReadTenthsC              
-000013cf  memccpy                       
-000013f1  memcmp                        
-0000140f  Relay_SetLamp                 
-00001427  Relay_SetPlug                 
-00001459  __aeabi_uldivmod              
-0000146d  TI_memcpy_small               
-0000147f  __TI_zero_init_nomemset       
-00001491  __aeabi_memset                
-00001491  __aeabi_memset4               
-00001491  __aeabi_memset8               
-0000149b  __aeabi_memclr                
-0000149b  __aeabi_memclr4               
-0000149b  __aeabi_memclr8               
-000014a3  wcslen                        
-000014c1  TI_memset_small               
-000014cf  __TI_decompress_none          
-000014dd  Door_IsOpen                   
-000014e9  main                          
-000014f5  __aeabi_errno_addr            
-000014fd  ResetISR                      
-00001503  abort                         
-00001508  C$$EXIT                       
-00001509  HOSTexit                      
-0000150d  _system_pre_init              
-00001511  __aeabi_memcpy                
-00001511  __aeabi_memcpy4               
-00001511  __aeabi_memcpy8               
-00001520  g_pfnVectors                  
-00001790  __aeabi_ctype_table_          
-00001790  __aeabi_ctype_table_C         
-00001944  __TI_Handler_Table_Base       
-00001950  __TI_Handler_Table_Limit      
-00001960  __TI_CINIT_Base               
-00001970  __TI_CINIT_Limit              
-00001970  __TI_CINIT_Warm               
+00000f89  Relay_Init                    
+00001013  __TI_decompress_lzss          
+00001087  App_Init                      
+000010eb  Time_Millis                   
+000011ab  Door_Update                   
+00001205  snprintf                      
+0000124d  atoi                          
+00001291  Time_Init                     
+000012d1  __TI_auto_init_nobinit_nopinit
+00001309  BT_SendLine                   
+0000133d  _c_int00_noargs               
+000013a1  LM35_ReadTenthsC              
+000013f3  memccpy                       
+00001415  memcmp                        
+0000144b  Relay_SetLamp                 
+00001461  Relay_SetPlug                 
+00001479  __aeabi_uldivmod              
+0000148d  TI_memcpy_small               
+0000149f  __TI_zero_init_nomemset       
+000014b1  __aeabi_memset                
+000014b1  __aeabi_memset4               
+000014b1  __aeabi_memset8               
+000014bb  __aeabi_memclr                
+000014bb  __aeabi_memclr4               
+000014bb  __aeabi_memclr8               
+000014c3  wcslen                        
+000014e1  TI_memset_small               
+000014ef  __TI_decompress_none          
+000014fd  Door_IsOpen                   
+00001509  main                          
+00001515  __aeabi_errno_addr            
+0000151d  ResetISR                      
+00001523  abort                         
+00001528  C$$EXIT                       
+00001529  HOSTexit                      
+0000152d  _system_pre_init              
+00001531  __aeabi_memcpy                
+00001531  __aeabi_memcpy4               
+00001531  __aeabi_memcpy8               
+00001540  g_pfnVectors                  
+000017b0  __aeabi_ctype_table_          
+000017b0  __aeabi_ctype_table_C         
+00001964  __TI_Handler_Table_Base       
+00001970  __TI_Handler_Table_Limit      
+00001980  __TI_CINIT_Base               
+00001990  __TI_CINIT_Limit              
+00001990  __TI_CINIT_Warm               
 20000000  __stack                       
 20000000  __start___llvm_prf_bits       
 20000000  __start___llvm_prf_cnts       
