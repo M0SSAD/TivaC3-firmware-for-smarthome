@@ -4,6 +4,7 @@
 #include "relay.h"
 #include "door.h"
 #include "lm35.h"
+#include "lcd.h" // For LCD
 #include <stdint.h>
 #include <stdbool.h>
 #include <string.h>
@@ -23,6 +24,38 @@ typedef struct {
 
 static AppState_t st;
 static uint32_t   next_temp_ms;
+
+// For LCD
+
+static void Update_LCD_Temperature(void)
+{
+    char line[17];
+
+    int32_t t = (st.temp_x10 < 0)
+                ? 0 : st.temp_x10;
+
+    int length;
+    int i;
+
+    if (!LCD_IsReady()) return;
+
+    length = snprintf(line, sizeof(line),
+                      "Temp: %ld.%ld C",
+                      (long)(t / 10),
+                      (long)(t % 10));
+
+    if (length < 0) return;
+
+    for (i = (length < 16) ? length : 16;
+         i < 16; ++i) {
+        line[i] = ' ';
+    }
+
+    line[16] = '\0';
+
+    LCD_SetCursor(1U, 0U);
+    LCD_WriteString(line);
+}
 
 /* To The App*/
 static void Send_Temp(void) {
@@ -90,13 +123,15 @@ static void Process_Line(const char *line) {
             Send_Ack(line);
             st.temp_x10 = LM35_ReadTenthsC();    // re-check right away
             Evaluate_Alarm();
+            Update_LCD_Temperature();
         }
         return;
     }
 
     if (strcmp(line, "STATUS?") == 0) {
         st.temp_x10 = LM35_ReadTenthsC();
-        Evaluate_Alarm();
+        st.alarm_on = (st.temp_x10 > (st.limit_c * 10));
+        Update_LCD_Temperature();
         // One item per line, reusing the board->app messages of the spec
         BT_SendLine(st.lamp_on ? "ACK:LAMP:1" : "ACK:LAMP:0");
         BT_SendLine(st.plug_on ? "ACK:PLUG:1" : "ACK:PLUG:0");
@@ -107,6 +142,14 @@ static void Process_Line(const char *line) {
     }
 }
 
+static void LCD_ShowHeader(void)
+{
+    LCD_SetCursor(0U, 0U);
+    LCD_WriteString("Room Temperature");
+}
+
+
+
 /* --------------------------------- public API ---------------------------- */
 void App_Init(void) {
     Time_Init();
@@ -115,10 +158,17 @@ void App_Init(void) {
     Door_Init();
     LM35_Init();
 
+
     st.lamp_on  = false;
     st.plug_on  = false;
     st.limit_c  = DEFAULT_LIMIT_C;
     st.temp_x10 = LM35_ReadTenthsC();
+
+    if (LCD_Init()) {
+        LCD_ShowHeader();
+        Update_LCD_Temperature();
+    }
+
     st.alarm_on = false;                 // first 1 s tick reports ALARM:1 if needed
 
     next_temp_ms = Time_Millis() + TEMP_PERIOD_MS;
@@ -133,11 +183,16 @@ void App_Task(void) {
     }
 
     // Temperature: every 1 s send TEMP, then ALARM if it changed
-    if ((int32_t)(Time_Millis() - next_temp_ms) >= 0) { // if the Time has passed the scheduled time to send.
-        next_temp_ms += TEMP_PERIOD_MS; // update the scheduled time for the next time.
+    if ((int32_t)(Time_Millis() - next_temp_ms) >= 0) {
+        next_temp_ms += TEMP_PERIOD_MS;
         st.temp_x10 = LM35_ReadTenthsC();
+
         Send_Temp();
         Evaluate_Alarm();
+        if (!LCD_IsReady() && LCD_Init()) {
+            LCD_ShowHeader();          /* LCD came up late, or recovered after an I2C glitch */
+        }
+        Update_LCD_Temperature();  // once, after the reading
     }
 
     // Commands from the phone

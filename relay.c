@@ -6,7 +6,7 @@
 #define PLUG_PIN_MASK  0x08U   // PA3
 #define RELAY_MASK     (LAMP_PIN_MASK | PLUG_PIN_MASK)
 
-// The relay modules are ACTIVE-HIGH: IN = 1 -> relay ON, IN = 0 -> relay OFF.
+// The relay modules: IN = 1 -> relay ON, IN = 0 -> relay OFF.
 static void Relay_Write(uint8_t pin_mask, bool on) {
     if (on) GPIO_PORTA_DATA_R |=  pin_mask;
     else    GPIO_PORTA_DATA_R &= ~pin_mask;
